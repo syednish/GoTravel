@@ -1,0 +1,27 @@
+/* 🧳 Booking Page */
+.booking-bg {
+  background: linear-gradient(135deg, #a1c4fd 0%, #c2e9fb 100%);
+  min-height: 100vh;
+}
+
+.booking-form {
+  max-width: 500px;
+  margin: 0 auto;
+  animation: fadeIn 1.5s ease;
+}
+
+.booking-form .form-control, .booking-form .form-select {
+  border-radius: 12px;
+  border: 1px solid #ccc;
+  transition: 0.3s;
+}
+
+.booking-form .form-control:focus, .booking-form .form-select:focus {
+  border-color: #667eea;
+  box-shadow: 0 0 10px rgba(118,75,162,0.2);
+}
+
+.booking-form button {
+  border-radius: 12px;
+  letter-spacing: 0.5px;
+}

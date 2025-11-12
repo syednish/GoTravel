@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>GoTravel ✈️ | Home</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- jQuery Mobile + Bootstrap -->
+  <link rel="stylesheet" href="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.css" />
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+
+  <!-- Custom CSS -->
+  <link rel="stylesheet" href="home.css">
+</head>
+<body>
+
+<!-- 🏖️ Home Page -->
+<div data-role="page" id="homePage" class="home-bg">
+
+  <!-- Header -->
+  <div data-role="header" class="header-gradient text-center py-3">
+    <h1 class="fw-bold text-light">🌍 GoTravel</h1>
+    <a href="index.html" class="btn btn-light btn-sm logout-btn">Logout 🚪</a>
+  </div>
+
+  <!-- Content -->
+  <div role="main" class="ui-content container text-center py-4">
+
+    <h2 class="fw-semibold mb-4 text-white">Discover Beautiful Destinations ✨</h2>
+
+    <!-- Bootstrap Carousel -->
+    <div id="travelCarousel" class="carousel slide shadow-lg rounded-4 overflow-hidden mb-4" data-bs-ride="carousel">
+      <div class="carousel-inner">
+        <div class="carousel-item active">
+          <img src="Image/flight.jpg" class="d-block w-100 carousel-img" alt="Beach">
+          <div class="carousel-caption">
+            <h5>We Fly Together</h5>
+            <p>Your Dream Destination will become true</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="Image/redangg.jpg" class="d-block w-100 carousel-img" alt="Mountains">
+          <div class="carousel-caption">
+            <h5>Pulau Redang</h5>
+            <p>Relax and feel the ocean breeze</p>
+          </div>
+        </div>
+
+        <div class="carousel-item">
+          <img src="Image/tokyo.jpg" class="d-block w-100 carousel-img" alt="City Lights">
+          <div class="carousel-caption">
+            <h5>Tokyo, Japan</h5>
+            <p>Explore the vibrant nightlife.</p>
+          </div>
+        </div>
+      </div>
+
+      <button class="carousel-control-prev" type="button" data-bs-target="#travelCarousel" data-bs-slide="prev">
+        <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+      </button>
+      <button class="carousel-control-next" type="button" data-bs-target="#travelCarousel" data-bs-slide="next">
+        <span class="carousel-control-next-icon" aria-hidden="true"></span>
+      </button>
+    </div>
+
+    <!-- Buttons -->
+    <div class="d-flex flex-column gap-3">
+      <a href="booking.html" class="btn btn-gradient py-2 fw-semibold">📝 Book Your Trip</a>
+      <a href="gallery.html" class="btn btn-gradient py-2 fw-semibold text-white border-gradient">📸 View Gallery</a>
+    </div>
+
+  </div>
+
+  <!-- Footer -->
+  <div data-role="footer" class="text-center py-3 text-light footer-fade">
+    <p>✈️ Ready for your next adventure? Let’s GoTravel!</p>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+<script src="https://code.jquery.com/mobile/1.4.5/jquery.mobile-1.4.5.min.js"></script>
+<script src="home.js"></script>
+
+</body>
+</html>

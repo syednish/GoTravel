@@ -1,0 +1,91 @@
+/* 🌈 GoTravel Global Styles */
+body {
+  font-family: 'Poppins', sans-serif;
+  margin: 0;
+  padding: 0;
+  background: #f5f7fa;
+}
+
+/* Gradient Background */
+.gradient-bg, .home-bg {
+  background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.header-gradient {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  position: relative;
+}
+
+.logout-btn {
+  position: absolute;
+  top: 10px;
+  right: 10px;
+}
+
+/* Login Card */
+.login-card {
+  background: white;
+  max-width: 400px;
+  border-radius: 20px;
+  margin-top: 60px;
+  animation: fadeIn 1.5s ease;
+}
+
+/* Gradient Text */
+.text-gradient {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+/* Carousel */
+.carousel-img {
+  height: 300px;
+  object-fit: cover;
+}
+
+.carousel-caption {
+  background: rgba(0,0,0,0.4);
+  border-radius: 12px;
+  padding: 10px;
+}
+
+/* Buttons */
+.btn-gradient {
+  background: linear-gradient(90deg, #667eea, #764ba2);
+  border: none;
+  color: #fff;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+.btn-gradient:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(118, 75, 162, 0.5);
+}
+
+.border-gradient {
+  border: 2px solid transparent;
+  border-image: linear-gradient(90deg, #667eea, #764ba2);
+  border-image-slice: 1;
+}
+
+.footer-fade {
+  background: transparent;
+  animation: fadeUp 2s ease;
+}
+
+/* Animations */
+@keyframes fadeIn {
+  from {opacity: 0; transform: translateY(30px);}
+  to {opacity: 1; transform: translateY(0);}
+}
+
+@keyframes fadeUp {
+  from {opacity: 0;}
+  to {opacity: 1;}
+}
